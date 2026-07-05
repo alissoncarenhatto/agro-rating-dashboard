@@ -1,0 +1,101 @@
+@if (operacao(); as op) {
+  <section class="page-head">
+    <div>
+      <p class="eyebrow">{{ op.codigo }}</p>
+      <h1>{{ op.produtor.nome }}</h1>
+    </div>
+    <span class="badge status-badge" [class]="op.status">{{ statusLabels[op.status] }}</span>
+  </section>
+
+  <section class="detail-grid">
+    <article class="panel">
+      <h2>Dados da operação</h2>
+      <dl class="facts">
+        <div>
+          <dt>CPF</dt>
+          <dd>{{ op.produtor.cpf }}</dd>
+        </div>
+        <div>
+          <dt>Localidade</dt>
+          <dd>{{ op.produtor.municipio }} / {{ op.produtor.uf }}</dd>
+        </div>
+        <div>
+          <dt>Cultura</dt>
+          <dd>{{ op.cultura }}</dd>
+        </div>
+        <div>
+          <dt>Área</dt>
+          <dd>{{ op.areaHectares }} ha</dd>
+        </div>
+        <div>
+          <dt>Safra</dt>
+          <dd>{{ op.safra }}</dd>
+        </div>
+        <div>
+          <dt>Valor</dt>
+          <dd>{{ op.valorSolicitado | currency: "BRL" }}</dd>
+        </div>
+      </dl>
+    </article>
+
+    <article class="panel">
+      <h2>Score de risco</h2>
+      <div class="gauge" [style.--score.%]="op.scoreRisco / 10">
+        <strong>{{ op.scoreRisco }}</strong>
+        <span>de 1000</span>
+      </div>
+      @if (op.status === "em_analise") {
+        <div class="actions">
+          <button type="button" (click)="abrirConfirmacao('aprovada')">
+            Aprovar
+          </button>
+          <button
+            type="button"
+            class="danger"
+            (click)="abrirConfirmacao('reprovada')"
+          >
+            Reprovar
+          </button>
+        </div>
+      }
+    </article>
+  </section>
+
+  <section class="detail">
+    <article class="panel history-panel">
+      <h2>Histórico</h2>
+      <ol class="timeline">
+        @for (evento of op.historico; track evento.data) {
+          <li>
+            <div class="timeline-meta">
+              <span class="badge" [class]="evento.status">{{
+                statusLabels[evento.status]
+              }}</span>
+              <strong>{{ evento.data | date: "dd/MM/yyyy HH:mm" }}</strong>
+            </div>
+            <p>{{ evento.observacao }}</p>
+            <small>{{ evento.responsavel }}</small>
+          </li>
+        }
+      </ol>
+    </article>
+  </section>
+} @else {
+  <div class="panel loading">Carregando detalhe...</div>
+}
+
+@if (operacao(); as op) {
+  <app-confirm-dialog
+    [open]="decisaoPendente() !== null"
+    [title]="decisaoPendente() === 'aprovada' ? 'Aprovar operação' : 'Reprovar operação'"
+    [message]="
+      decisaoPendente() === 'aprovada'
+        ? 'Confirma a aprovação desta operação de crédito? A alteração será aplicada imediatamente.'
+        : 'Confirma a reprovação desta operação de crédito? A alteração será aplicada imediatamente.'
+    "
+    [confirmLabel]="decisaoPendente() === 'aprovada' ? 'Aprovar' : 'Reprovar'"
+    [variant]="decisaoPendente() === 'reprovada' ? 'danger' : 'default'"
+    (confirm)="confirmarDecisao(op)"
+    (cancel)="cancelarConfirmacao()"
+  />
+}

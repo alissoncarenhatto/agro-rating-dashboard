@@ -1,0 +1,88 @@
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Crédito rural</p>
+    <h1>Operações</h1>
+  </div>
+  <a class="button gap-1.5" routerLink="/operacoes/nova">
+    <svg lucidePlus size="18"></svg>
+    Nova operação
+  </a>
+</section>
+
+<form class="filters panel" [formGroup]="filters">
+  <label>
+    Produtor
+    <input type="search" formControlName="busca" placeholder="Buscar por nome" />
+  </label>
+  <label>
+    Status
+    <select formControlName="status">
+      <option value="">Todos</option>
+      @for (status of statusOptions; track status) {
+        <option [value]="status">{{ statusLabels[status] }}</option>
+      }
+    </select>
+  </label>
+  <fieldset class="score-range">
+    <legend>Faixa de score</legend>
+    <div class="score-range-values">
+      <span>Mín. {{ filters.controls.scoreMin.value }}</span>
+      <span>Máx. {{ filters.controls.scoreMax.value }}</span>
+    </div>
+    <div
+      class="dual-range"
+      [style.--range-start]="scoreRangeStart()"
+      [style.--range-end]="scoreRangeEnd()"
+    >
+      <span class="dual-range-track" aria-hidden="true"></span>
+      <input
+        aria-label="Score mínimo"
+        class="range-min"
+        type="range"
+        formControlName="scoreMin"
+        min="0"
+        max="1000"
+        step="10"
+        (input)="setScoreMin($any($event.target).value)"
+      />
+      <input
+        aria-label="Score máximo"
+        class="range-max"
+        type="range"
+        formControlName="scoreMax"
+        min="0"
+        max="1000"
+        step="10"
+        (input)="setScoreMax($any($event.target).value)"
+      />
+    </div>
+  </fieldset>
+</form>
+
+@if (vm$ | async; as vm) {
+  <section class="panel table-panel">
+    @if (loading$ | async) {
+      <div class="loading">Carregando operações...</div>
+    }
+    <app-table
+      [columns]="columns"
+      [rows]="vm.itens"
+      [trackBy]="trackOperacao"
+      emptyMessage="Nenhuma operação encontrada."
+      (sort)="sortTable($event)"
+      (rowSelected)="openOperacao($event)"
+    />
+    <footer class="pagination">
+      <span>{{ vm.total }} registros</span>
+      <button type="button" class="pagination-button" (click)="page(vm.pagina - 1)" [disabled]="vm.pagina <= 1">
+        <svg lucideChevronLeft size="16"></svg>
+        Anterior
+      </button>
+      <strong>Página {{ vm.pagina }} de {{ totalPages(vm.total, vm.tamanhoPagina) }}</strong>
+      <button type="button" class="pagination-button" (click)="page(vm.pagina + 1)" [disabled]="vm.pagina >= totalPages(vm.total, vm.tamanhoPagina)">
+        Próxima
+        <svg lucideChevronRight size="16"></svg>
+      </button>
+    </footer>
+  </section>
+}

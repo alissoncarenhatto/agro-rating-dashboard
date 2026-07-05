@@ -1,0 +1,20 @@
+.history-panel {
+  padding: 1.25rem;
+}
+
+.history-panel .timeline {
+  margin-top: 1rem;
+  padding: 0;
+}
+
+.timeline-meta {
+  align-items: center;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.timeline-meta strong {
+  font-size: 0.95rem;
+  line-height: 1;
+}

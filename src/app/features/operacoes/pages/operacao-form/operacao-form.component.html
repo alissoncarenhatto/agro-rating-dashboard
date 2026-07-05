@@ -1,0 +1,97 @@
+<section class="page-head">
+  <div>
+    <p class="eyebrow">Cadastro</p>
+    <h1>Nova operação</h1>
+  </div>
+</section>
+
+<form class="panel form-grid" [formGroup]="form" (ngSubmit)="submit()">
+  <label>
+    Nome do produtor
+    <input formControlName="nome" />
+    @if (form.controls.nome.touched && form.controls.nome.invalid) {
+      <span class="control-error">Informe pelo menos 3 caracteres.</span>
+    }
+  </label>
+
+  <label>
+    CPF
+    <input formControlName="cpf" inputmode="numeric" maxlength="14" (input)="maskCpf()" />
+    @if (form.controls.cpf.pending) { <span class="hint">Verificando CPF...</span> }
+    @if (form.controls.cpf.touched && form.controls.cpf.hasError('cpf')) {
+      <span class="control-error">CPF inválido.</span>
+    }
+    @if (form.controls.cpf.touched && form.controls.cpf.hasError('cpfDuplicado')) {
+      <span class="control-error">Este CPF já possui uma operação cadastrada.</span>
+    }
+  </label>
+
+  <label>
+    Município
+    <input formControlName="municipio" />
+    @if (form.controls.municipio.touched && form.controls.municipio.invalid) {
+      <span class="control-error">Informe o município.</span>
+    }
+  </label>
+
+  <label>
+    UF
+    <input formControlName="uf" maxlength="2" />
+    @if (form.controls.uf.touched && form.controls.uf.invalid) {
+      <span class="control-error">Informe a UF com 2 letras.</span>
+    }
+  </label>
+
+  <label>
+    Cultura
+    <select formControlName="cultura">
+      <option value="">Selecione</option>
+      @for (cultura of culturas; track cultura) {
+        <option [value]="cultura">{{ culturaLabels[cultura] }}</option>
+      }
+    </select>
+    @if (form.controls.cultura.touched && form.controls.cultura.invalid) {
+      <span class="control-error">Selecione a cultura.</span>
+    }
+  </label>
+
+  <label>
+    Área (hectares)
+    <input type="number" formControlName="areaHectares" min="0" />
+    @if (form.controls.areaHectares.touched && form.controls.areaHectares.invalid) {
+      <span class="control-error">Informe uma área maior que zero.</span>
+    }
+  </label>
+
+  <label>
+    Valor solicitado
+    <input formControlName="valorSolicitado" inputmode="numeric" (input)="maskCurrency($event)" />
+    @if (form.controls.valorSolicitado.touched && form.controls.valorSolicitado.hasError('required')) {
+      <span class="control-error">Informe o valor solicitado.</span>
+    }
+    @if (form.controls.valorSolicitado.touched && form.controls.valorSolicitado.hasError('valorSolicitado')) {
+      <span class="control-error">Use um valor entre R$ 10.000 e R$ 50.000.000.</span>
+    }
+  </label>
+
+  <label>
+    Safra
+    <input formControlName="safra" placeholder="2026/2027" />
+    @if (form.controls.safra.touched && form.controls.safra.invalid) {
+      <span class="control-error">Informe a safra.</span>
+    }
+  </label>
+
+  @if (form.invalid && form.touched) {
+    <div class="field-error">Revise os campos destacados antes de enviar.</div>
+  }
+  @if (apiError()) {
+    <div class="field-error">{{ apiError() }}</div>
+  }
+
+  <div class="form-actions">
+    <button type="submit" [disabled]="form.invalid || form.pending || submitting()">
+      {{ submitting() ? 'Salvando...' : 'Cadastrar operação' }}
+    </button>
+  </div>
+</form>

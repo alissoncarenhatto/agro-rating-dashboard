@@ -1,0 +1,322 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InterVariable";
+  src: url("/font-files/InterVariable.woff2?v=4.1") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "InterVariable", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-agro-bg: var(--agro-bg);
+  --color-agro-surface: var(--agro-surface);
+  --color-agro-ink: var(--agro-ink);
+  --color-agro-muted: var(--agro-muted);
+  --color-agro-line: var(--agro-line);
+  --color-agro-brand: var(--agro-brand);
+  --color-agro-strong: var(--agro-strong);
+  --color-agro-danger: var(--agro-danger);
+  --color-agro-warning: var(--agro-warning);
+  --color-agro-ok: var(--agro-ok);
+}
+
+@layer base {
+  :root {
+    --agro-bg: #f4f6f3;
+    --agro-surface: #ffffff;
+    --agro-ink: #152018;
+    --agro-muted: #617067;
+    --agro-line: #dce3dc;
+    --agro-brand: #2d6a4f;
+    --agro-strong: #1b4332;
+    --agro-danger: #b42318;
+    --agro-warning: #b7791f;
+    --agro-ok: #28724f;
+    --agro-soft: #e9f7ef;
+    --agro-hover: #f8faf7;
+    --agro-warning-soft: #fff7e6;
+    --agro-danger-soft: #fff0ee;
+    --agro-gauge-rest: #e4e9e2;
+    --agro-overlay: rgb(21 32 24 / 0.52);
+    --agro-shadow: 0 8px 24px rgb(21 32 24 / 0.06);
+    --agro-shadow-strong: 0 16px 40px rgb(21 32 24 / 0.18);
+  }
+
+  :root[data-theme="dark"] {
+    --agro-bg: #0f1712;
+    --agro-surface: #17231c;
+    --agro-ink: #edf6ef;
+    --agro-muted: #a4b4aa;
+    --agro-line: #2a3b31;
+    --agro-brand: #74c69d;
+    --agro-strong: #b7e4c7;
+    --agro-danger: #f87171;
+    --agro-warning: #fbbf24;
+    --agro-ok: #86efac;
+    --agro-soft: #163525;
+    --agro-hover: #1e2d24;
+    --agro-warning-soft: #33290d;
+    --agro-danger-soft: #371818;
+    --agro-gauge-rest: #2a3b31;
+    --agro-overlay: rgb(4 8 6 / 0.72);
+    --agro-shadow: 0 12px 32px rgb(0 0 0 / 0.28);
+    --agro-shadow-strong: 0 20px 48px rgb(0 0 0 / 0.42);
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply m-0 min-w-80 bg-agro-bg font-sans text-agro-ink antialiased;
+  }
+
+  button,
+  .button {
+    @apply inline-flex min-h-10 cursor-pointer items-center justify-center rounded-lg border-0 bg-agro-brand px-3.5 text-white no-underline disabled:cursor-not-allowed disabled:opacity-55;
+    font: inherit;
+  }
+
+  button.danger {
+    @apply bg-agro-danger;
+  }
+
+  button.ghost {
+    @apply border border-agro-line bg-transparent text-agro-ink;
+  }
+
+  input,
+  select {
+    @apply min-h-10 w-full rounded-lg border border-agro-line bg-agro-surface px-2.5 py-2 text-agro-ink outline-agro-brand;
+    font: inherit;
+  }
+
+  input.ng-invalid.ng-touched,
+  select.ng-invalid.ng-touched {
+    @apply border-agro-danger outline-agro-danger;
+  }
+
+  label {
+    @apply grid gap-1.5 text-sm font-semibold text-agro-muted;
+  }
+
+  h1,
+  h2,
+  p {
+    @apply m-0;
+  }
+
+  h1 {
+    @apply text-3xl font-bold leading-tight sm:text-4xl;
+  }
+
+  h2 {
+    @apply mb-4 text-lg font-bold;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-lg border border-agro-line bg-agro-surface;
+    box-shadow: var(--agro-shadow);
+  }
+
+  .page-head {
+    @apply my-5 flex items-center justify-between gap-5 max-sm:block;
+  }
+
+  .eyebrow {
+    @apply text-xs font-extrabold uppercase tracking-wider text-agro-brand;
+  }
+
+  .filters,
+  .form-grid {
+    @apply grid gap-3.5 p-4;
+  }
+
+  .filters {
+    @apply grid-cols-1 md:grid-cols-4;
+  }
+
+  .form-grid {
+    @apply grid-cols-1 items-start md:grid-cols-2;
+  }
+
+  .form-actions,
+  .field-error {
+    @apply md:col-span-2;
+  }
+
+  .field-error {
+    @apply font-bold text-agro-danger;
+  }
+
+  .control-error {
+    @apply text-xs font-bold text-agro-danger;
+  }
+
+  .hint {
+    @apply text-xs text-agro-muted;
+  }
+
+  .table-panel {
+    @apply relative mt-4 overflow-auto;
+  }
+
+  table {
+    @apply w-full min-w-[900px] border-collapse;
+  }
+
+  th,
+  td {
+    @apply border-b border-agro-line px-4 py-3.5 text-left;
+  }
+
+  th {
+    @apply text-xs uppercase text-agro-muted;
+  }
+
+  tbody tr {
+    @apply cursor-pointer hover:bg-[var(--agro-hover)];
+  }
+
+  .empty,
+  .loading {
+    @apply p-6 text-center text-agro-muted;
+  }
+
+  .link-button {
+    @apply min-h-0 bg-transparent p-0 font-bold text-agro-brand;
+  }
+
+  .badge {
+    @apply inline-flex rounded-full border px-3 py-1 text-xs font-extrabold uppercase tracking-wide;
+  }
+
+  .badge.em_analise {
+    @apply border-agro-warning bg-[var(--agro-warning-soft)] text-agro-warning;
+  }
+
+  .badge.aprovada {
+    @apply border-agro-ok bg-[var(--agro-soft)] text-agro-ok;
+  }
+
+  .badge.reprovada {
+    @apply border-agro-danger bg-[var(--agro-danger-soft)] text-agro-danger;
+  }
+
+  .status-badge {
+    @apply px-5 py-2 text-sm;
+    box-shadow: var(--agro-shadow);
+  }
+
+  .score {
+    @apply font-extrabold;
+  }
+
+  .pagination {
+    @apply flex flex-wrap items-center justify-end gap-3 px-4 py-3.5;
+  }
+
+  .back {
+    @apply mb-2.5 inline-flex items-center gap-1.5 font-extrabold text-agro-brand no-underline;
+  }
+
+  .detail-grid {
+    @apply mb-4 grid grid-cols-1 gap-4 lg:grid-cols-[2fr_1fr];
+  }
+
+  .detail-grid .panel,
+  .timeline,
+  .facts {
+    @apply p-4;
+  }
+
+  .facts {
+    @apply m-0 grid grid-cols-1 gap-3 md:grid-cols-2;
+  }
+
+  .facts div {
+    @apply border-b border-agro-line pb-2.5;
+  }
+
+  .facts dt {
+    @apply text-xs font-extrabold uppercase text-agro-muted;
+  }
+
+  .facts dd {
+    @apply m-0 mt-1;
+  }
+
+  .gauge {
+    @apply relative mx-auto my-3 grid h-44 w-44 place-items-center rounded-full;
+    background: conic-gradient(var(--color-agro-brand) var(--score), var(--agro-gauge-rest) 0);
+  }
+
+  .gauge::after {
+    @apply absolute inset-4 rounded-full bg-agro-surface content-[''];
+  }
+
+  .nav-link {
+    @apply inline-flex items-center gap-1.5 rounded-lg px-3 py-2 font-extrabold text-agro-muted no-underline hover:bg-[var(--agro-soft)] hover:text-agro-strong;
+  }
+
+  .nav-link.active {
+    @apply bg-[var(--agro-soft)] text-agro-strong;
+  }
+
+  .theme-toggle {
+    @apply min-h-10 w-10 rounded-full border border-agro-line bg-agro-surface px-0 text-agro-muted hover:border-agro-brand hover:text-agro-brand;
+  }
+
+  .user-pill {
+    @apply inline-flex min-h-10 items-center gap-1.5 rounded-full border border-agro-brand bg-[var(--agro-soft)] px-3 text-sm font-extrabold text-agro-strong;
+  }
+
+  .logout-button {
+    @apply gap-1.5 border border-agro-danger bg-agro-surface text-agro-danger hover:bg-[var(--agro-danger-soft)];
+  }
+
+  .gauge strong,
+  .gauge span {
+    @apply relative z-[1];
+  }
+
+  .gauge strong {
+    @apply self-end text-3xl;
+  }
+
+  .gauge span {
+    @apply self-start text-agro-muted;
+  }
+
+  .actions {
+    @apply flex justify-center gap-2.5;
+  }
+
+  .timeline {
+    @apply m-0 grid list-none gap-3.5;
+  }
+
+  .timeline li {
+    @apply border-l-4 border-agro-line pl-3.5;
+  }
+
+  .timeline p {
+    @apply my-2;
+  }
+
+  .timeline small {
+    @apply text-agro-muted;
+  }
+
+  .auth-page {
+    @apply grid min-h-[calc(100vh-140px)] place-items-center;
+  }
+
+  .auth-card {
+    @apply grid w-full max-w-[420px] gap-3.5 p-7;
+  }
+}

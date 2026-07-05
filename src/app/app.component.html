@@ -1,0 +1,55 @@
+<header class="sticky top-0 z-10 grid min-h-17 grid-cols-[auto_1fr_auto] items-center gap-4 border-b border-agro-line bg-agro-surface/90 px-4 backdrop-blur max-md:flex max-md:flex-col max-md:items-start max-md:py-3 md:px-12">
+  <a class="inline-flex items-center gap-2.5 font-black no-underline" routerLink="/operacoes" aria-label="AgroRating Dashboard">
+    <span class="grid h-9 w-9 place-items-center rounded-lg bg-agro-strong text-white">AR</span>
+    <span>AgroRating</span>
+  </a>
+
+  @if (auth.sessao(); as sessao) {
+    <nav class="justify-self-center flex gap-2 max-md:w-full" aria-label="Principal">
+      <a class="nav-link" routerLink="/operacoes" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        <svg lucideList size="18"></svg>
+        Operações
+      </a>
+      <a class="nav-link" routerLink="/operacoes/nova" routerLinkActive="active">
+        <svg lucidePlus size="18"></svg>
+        Nova
+      </a>
+    </nav>
+    <div class="flex items-center justify-end gap-2.5 max-md:w-full max-md:justify-start">
+      <button
+        type="button"
+        class="theme-toggle"
+        [attr.aria-label]="theme.isDark() ? 'Ativar tema claro' : 'Ativar tema escuro'"
+        (click)="theme.toggle()"
+      >
+        @if (theme.isDark()) {
+          <svg lucideSun size="18"></svg>
+        } @else {
+          <svg lucideMoon size="18"></svg>
+        }
+      </button>
+      <span class="user-pill">
+        <svg lucideUser size="17"></svg>
+        {{ sessao.usuario.nome }}
+      </span>
+      <button type="button" class="logout-button" (click)="auth.logout()">
+        <svg lucideLogOut size="18"></svg>
+        Sair
+      </button>
+    </div>
+  }
+</header>
+
+@if (errors.mensagem(); as mensagem) {
+  <div class="fixed right-5 top-21 z-20 rounded-lg border border-agro-line bg-agro-surface px-4 py-3 font-bold text-agro-ink shadow-[0_16px_40px_rgb(21_32_24_/_0.18)]" role="status">{{ mensagem }}</div>
+}
+
+<main class="mx-auto max-w-[1180px] px-4 py-7 md:px-12">
+  @if (backLink(); as back) {
+    <a class="back" [routerLink]="back.commands">
+      <svg lucideArrowLeft size="18"></svg>
+      {{ back.label }}
+    </a>
+  }
+  <router-outlet />
+</main>

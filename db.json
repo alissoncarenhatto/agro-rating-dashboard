@@ -1,0 +1,1522 @@
+{
+  "operacoes": [
+    {
+      "id": 1,
+      "codigo": "OP-2026-0001",
+      "produtor": {
+        "nome": "José Silva Carvalho",
+        "cpf": "83863794052",
+        "municipio": "Luís Eduardo Magalhães",
+        "uf": "BA"
+      },
+      "cultura": "soja",
+      "areaHectares": 7043,
+      "valorSolicitado": 50000000,
+      "scoreRisco": 209,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-01-27T10:58:00-03:00",
+      "atualizadaEm": "2026-01-31T16:28:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-27T10:58:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-01-31T16:28:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "codigo": "OP-2026-0002",
+      "produtor": {
+        "nome": "Juliana Ribeiro Carvalho",
+        "cpf": "61849593108",
+        "municipio": "Sapezal",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 245,
+      "valorSolicitado": 1217534.23,
+      "scoreRisco": 487,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-31T04:44:00-03:00",
+      "atualizadaEm": "2026-04-12T09:26:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-31T04:44:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-04-12T09:26:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "codigo": "OP-2026-0003",
+      "produtor": {
+        "nome": "Pedro Ferreira Oliveira",
+        "cpf": "41928327630",
+        "municipio": "Chapadão do Sul",
+        "uf": "MS"
+      },
+      "cultura": "soja",
+      "areaHectares": 1078,
+      "valorSolicitado": 7149240.9,
+      "scoreRisco": 493,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-17T12:38:00-03:00",
+      "atualizadaEm": "2026-05-17T12:38:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-17T12:38:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "codigo": "OP-2026-0004",
+      "produtor": {
+        "nome": "Larissa Nascimento Ribeiro",
+        "cpf": "37672423894",
+        "municipio": "Chapadão do Sul",
+        "uf": "MS"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 769,
+      "valorSolicitado": 3927722.19,
+      "scoreRisco": 187,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-04T05:04:00-03:00",
+      "atualizadaEm": "2026-05-04T05:04:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-04T05:04:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "codigo": "OP-2026-0005",
+      "produtor": {
+        "nome": "Helena Rocha Cardoso",
+        "cpf": "69166978491",
+        "municipio": "Uberlândia",
+        "uf": "MG"
+      },
+      "cultura": "milho",
+      "areaHectares": 85,
+      "valorSolicitado": 630069.64,
+      "scoreRisco": 232,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-05-19T03:50:00-03:00",
+      "atualizadaEm": "2026-05-19T03:50:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-19T03:50:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "codigo": "OP-2026-0006",
+      "produtor": {
+        "nome": "José Teixeira Carvalho",
+        "cpf": "89325288028",
+        "municipio": "Não-Me-Toque",
+        "uf": "RS"
+      },
+      "cultura": "algodao",
+      "areaHectares": 78,
+      "valorSolicitado": 425037.92,
+      "scoreRisco": 859,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-04-21T07:12:00-03:00",
+      "atualizadaEm": "2026-05-06T20:05:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-21T07:12:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-05-06T20:05:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "codigo": "OP-2026-0007",
+      "produtor": {
+        "nome": "Camila Silva Pereira",
+        "cpf": "27824896315",
+        "municipio": "Barreiras",
+        "uf": "BA"
+      },
+      "cultura": "milho",
+      "areaHectares": 262,
+      "valorSolicitado": 1065204.32,
+      "scoreRisco": 700,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-06-07T21:14:00-03:00",
+      "atualizadaEm": "2026-06-09T06:11:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-06-07T21:14:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-06-09T06:11:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "codigo": "OP-2026-0008",
+      "produtor": {
+        "nome": "Eduardo Barbosa Martins",
+        "cpf": "31051834775",
+        "municipio": "Balsas",
+        "uf": "MA"
+      },
+      "cultura": "cafe",
+      "areaHectares": 165,
+      "valorSolicitado": 481167.77,
+      "scoreRisco": 141,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-01-28T06:46:00-03:00",
+      "atualizadaEm": "2026-01-29T21:15:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-28T06:46:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-01-29T21:15:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "codigo": "OP-2026-0009",
+      "produtor": {
+        "nome": "Larissa Costa Cardoso",
+        "cpf": "06513338735",
+        "municipio": "Cristalina",
+        "uf": "GO"
+      },
+      "cultura": "milho",
+      "areaHectares": 250,
+      "valorSolicitado": 778279.42,
+      "scoreRisco": 794,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-09T12:33:00-03:00",
+      "atualizadaEm": "2026-03-23T00:57:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-09T12:33:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-03-23T00:57:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "codigo": "OP-2026-0010",
+      "produtor": {
+        "nome": "Juliana Rodrigues Carvalho",
+        "cpf": "32677360217",
+        "municipio": "Balsas",
+        "uf": "MA"
+      },
+      "cultura": "soja",
+      "areaHectares": 5130,
+      "valorSolicitado": 16089766.54,
+      "scoreRisco": 787,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-02-09T23:55:00-03:00",
+      "atualizadaEm": "2026-02-09T23:55:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-09T23:55:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "codigo": "OP-2026-0011",
+      "produtor": {
+        "nome": "João Barbosa Carvalho",
+        "cpf": "98050097854",
+        "municipio": "Barreiras",
+        "uf": "BA"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 4965,
+      "valorSolicitado": 43307533.56,
+      "scoreRisco": 922,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-05T02:15:00-03:00",
+      "atualizadaEm": "2026-02-09T14:47:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-05T02:15:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-02-09T14:47:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "codigo": "OP-2026-0012",
+      "produtor": {
+        "nome": "Carlos Campos Oliveira",
+        "cpf": "43534624742",
+        "municipio": "Chapadão do Sul",
+        "uf": "MS"
+      },
+      "cultura": "soja",
+      "areaHectares": 202,
+      "valorSolicitado": 1035157.3,
+      "scoreRisco": 703,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-04-25T05:22:00-03:00",
+      "atualizadaEm": "2026-04-27T10:18:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-25T05:22:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-04-27T10:18:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "codigo": "OP-2026-0013",
+      "produtor": {
+        "nome": "Antônio Silva Dias",
+        "cpf": "98084124161",
+        "municipio": "Cristalina",
+        "uf": "GO"
+      },
+      "cultura": "trigo",
+      "areaHectares": 75,
+      "valorSolicitado": 434118.79,
+      "scoreRisco": 255,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-30T21:04:00-03:00",
+      "atualizadaEm": "2026-04-04T18:32:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-30T21:04:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-04-04T18:32:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "codigo": "OP-2026-0014",
+      "produtor": {
+        "nome": "Larissa Costa Carvalho",
+        "cpf": "01640052429",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "algodao",
+      "areaHectares": 3167,
+      "valorSolicitado": 20973605.5,
+      "scoreRisco": 390,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-18T08:44:00-03:00",
+      "atualizadaEm": "2026-02-18T08:44:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-18T08:44:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "codigo": "OP-2026-0015",
+      "produtor": {
+        "nome": "Patrícia Teixeira Rocha",
+        "cpf": "53315869294",
+        "municipio": "Primavera do Leste",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 69,
+      "valorSolicitado": 546815.87,
+      "scoreRisco": 716,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-06T19:33:00-03:00",
+      "atualizadaEm": "2026-02-11T12:03:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-06T19:33:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-02-11T12:03:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "codigo": "OP-2026-0016",
+      "produtor": {
+        "nome": "Marcos Rodrigues Rocha",
+        "cpf": "16073375417",
+        "municipio": "Sorriso",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 980,
+      "valorSolicitado": 7560237.84,
+      "scoreRisco": 872,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-25T15:50:00-03:00",
+      "atualizadaEm": "2026-04-25T15:50:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-25T15:50:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "codigo": "OP-2026-0017",
+      "produtor": {
+        "nome": "Pedro Silva Almeida",
+        "cpf": "29401965595",
+        "municipio": "Uberlândia",
+        "uf": "MG"
+      },
+      "cultura": "soja",
+      "areaHectares": 442,
+      "valorSolicitado": 2113842.83,
+      "scoreRisco": 641,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-03-17T02:07:00-03:00",
+      "atualizadaEm": "2026-03-18T20:04:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-17T02:07:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-03-18T20:04:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "codigo": "OP-2026-0018",
+      "produtor": {
+        "nome": "Cláudia Campos Pereira",
+        "cpf": "61595148493",
+        "municipio": "Uberlândia",
+        "uf": "MG"
+      },
+      "cultura": "cafe",
+      "areaHectares": 1863,
+      "valorSolicitado": 9937938.48,
+      "scoreRisco": 652,
+      "status": "reprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-02-10T02:14:00-03:00",
+      "atualizadaEm": "2026-02-22T02:48:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-10T02:14:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-02-22T02:48:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "codigo": "OP-2026-0019",
+      "produtor": {
+        "nome": "Maria Barbosa Ferreira",
+        "cpf": "69957773879",
+        "municipio": "Primavera do Leste",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 7048,
+      "valorSolicitado": 50000000,
+      "scoreRisco": 750,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-02-02T14:35:00-03:00",
+      "atualizadaEm": "2026-02-03T14:42:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-02T14:35:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-02-03T14:42:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "codigo": "OP-2026-0020",
+      "produtor": {
+        "nome": "Marcos Oliveira Ferreira",
+        "cpf": "76936763251",
+        "municipio": "Primavera do Leste",
+        "uf": "MT"
+      },
+      "cultura": "algodao",
+      "areaHectares": 208,
+      "valorSolicitado": 1429619.75,
+      "scoreRisco": 350,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-05-08T19:59:00-03:00",
+      "atualizadaEm": "2026-05-16T04:06:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-08T19:59:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-05-16T04:06:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "codigo": "OP-2026-0021",
+      "produtor": {
+        "nome": "José Rocha Nascimento",
+        "cpf": "79868727723",
+        "municipio": "Sapezal",
+        "uf": "MT"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 228,
+      "valorSolicitado": 1396075.39,
+      "scoreRisco": 244,
+      "status": "reprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-03-03T19:09:00-03:00",
+      "atualizadaEm": "2026-03-12T06:22:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-03T19:09:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-03-12T06:22:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "codigo": "OP-2026-0022",
+      "produtor": {
+        "nome": "Pedro Carvalho Campos",
+        "cpf": "23166587683",
+        "municipio": "Balsas",
+        "uf": "MA"
+      },
+      "cultura": "algodao",
+      "areaHectares": 2134,
+      "valorSolicitado": 9298335.18,
+      "scoreRisco": 398,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-03T13:03:00-03:00",
+      "atualizadaEm": "2026-04-06T19:46:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-03T13:03:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-04-06T19:46:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "codigo": "OP-2026-0023",
+      "produtor": {
+        "nome": "Luiz Rocha Barbosa",
+        "cpf": "73467065600",
+        "municipio": "Barreiras",
+        "uf": "BA"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 7771,
+      "valorSolicitado": 38641116.34,
+      "scoreRisco": 126,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-29T14:12:00-03:00",
+      "atualizadaEm": "2026-04-13T10:26:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-29T14:12:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-04-13T10:26:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "codigo": "OP-2026-0024",
+      "produtor": {
+        "nome": "Patrícia Costa Farias",
+        "cpf": "65375564653",
+        "municipio": "Primavera do Leste",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 150,
+      "valorSolicitado": 456848.78,
+      "scoreRisco": 558,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-24T09:49:00-03:00",
+      "atualizadaEm": "2026-05-24T09:49:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-24T09:49:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "codigo": "OP-2026-0025",
+      "produtor": {
+        "nome": "Antônio Moreira Silva",
+        "cpf": "27193745204",
+        "municipio": "Paragominas",
+        "uf": "PA"
+      },
+      "cultura": "milho",
+      "areaHectares": 3336,
+      "valorSolicitado": 9827920.74,
+      "scoreRisco": 787,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-06-17T23:45:00-03:00",
+      "atualizadaEm": "2026-06-18T04:51:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-06-17T23:45:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-06-18T04:51:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "codigo": "OP-2026-0026",
+      "produtor": {
+        "nome": "Marcos Ferreira Pereira",
+        "cpf": "91905865147",
+        "municipio": "Cristalina",
+        "uf": "GO"
+      },
+      "cultura": "soja",
+      "areaHectares": 1479,
+      "valorSolicitado": 7510737.47,
+      "scoreRisco": 852,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-08T21:23:00-03:00",
+      "atualizadaEm": "2026-05-19T16:54:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-08T21:23:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-05-19T16:54:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "codigo": "OP-2026-0027",
+      "produtor": {
+        "nome": "João Rocha Moreira",
+        "cpf": "76945314790",
+        "municipio": "Rio Verde",
+        "uf": "GO"
+      },
+      "cultura": "milho",
+      "areaHectares": 142,
+      "valorSolicitado": 756954.63,
+      "scoreRisco": 871,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-14T03:43:00-03:00",
+      "atualizadaEm": "2026-03-01T06:11:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-14T03:43:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-03-01T06:11:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "codigo": "OP-2026-0028",
+      "produtor": {
+        "nome": "Patrícia Cardoso Farias",
+        "cpf": "83136783727",
+        "municipio": "Palmas",
+        "uf": "TO"
+      },
+      "cultura": "milho",
+      "areaHectares": 57,
+      "valorSolicitado": 323137.25,
+      "scoreRisco": 483,
+      "status": "reprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-04-22T13:43:00-03:00",
+      "atualizadaEm": "2026-05-04T15:25:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-22T13:43:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-05-04T15:25:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "codigo": "OP-2026-0029",
+      "produtor": {
+        "nome": "Patrícia Silva Oliveira",
+        "cpf": "85574443112",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "soja",
+      "areaHectares": 4008,
+      "valorSolicitado": 25170686.11,
+      "scoreRisco": 604,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-06T07:38:00-03:00",
+      "atualizadaEm": "2026-02-06T07:38:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-06T07:38:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "codigo": "OP-2026-0030",
+      "produtor": {
+        "nome": "Maria Pereira Teixeira",
+        "cpf": "34352408220",
+        "municipio": "Não-Me-Toque",
+        "uf": "RS"
+      },
+      "cultura": "algodao",
+      "areaHectares": 743,
+      "valorSolicitado": 3192854.95,
+      "scoreRisco": 723,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-02-13T04:42:00-03:00",
+      "atualizadaEm": "2026-02-13T04:42:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-13T04:42:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "codigo": "OP-2026-0031",
+      "produtor": {
+        "nome": "Carlos Souza Teixeira",
+        "cpf": "04711671935",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "algodao",
+      "areaHectares": 82,
+      "valorSolicitado": 510976.23,
+      "scoreRisco": 600,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-25T09:39:00-03:00",
+      "atualizadaEm": "2026-02-25T09:39:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-25T09:39:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "codigo": "OP-2026-0032",
+      "produtor": {
+        "nome": "Paulo Costa Cardoso",
+        "cpf": "49909133458",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "soja",
+      "areaHectares": 542,
+      "valorSolicitado": 3491057.09,
+      "scoreRisco": 929,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-01-20T16:11:00-03:00",
+      "atualizadaEm": "2026-01-28T09:41:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-20T16:11:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-01-28T09:41:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "codigo": "OP-2026-0033",
+      "produtor": {
+        "nome": "Marcos Nascimento Rodrigues",
+        "cpf": "71349361801",
+        "municipio": "Primavera do Leste",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 5190,
+      "valorSolicitado": 33007220.67,
+      "scoreRisco": 418,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-06-19T16:42:00-03:00",
+      "atualizadaEm": "2026-06-19T16:42:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-06-19T16:42:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "codigo": "OP-2026-0034",
+      "produtor": {
+        "nome": "Paulo Carvalho Costa",
+        "cpf": "64887719060",
+        "municipio": "Rio Verde",
+        "uf": "GO"
+      },
+      "cultura": "soja",
+      "areaHectares": 6374,
+      "valorSolicitado": 50000000,
+      "scoreRisco": 415,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-03-07T20:31:00-03:00",
+      "atualizadaEm": "2026-03-07T20:31:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-07T20:31:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "codigo": "OP-2026-0035",
+      "produtor": {
+        "nome": "Maria Farias Carvalho",
+        "cpf": "27874296702",
+        "municipio": "Sorriso",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 296,
+      "valorSolicitado": 2663177.33,
+      "scoreRisco": 808,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-20T05:58:00-03:00",
+      "atualizadaEm": "2026-04-20T05:58:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-20T05:58:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "codigo": "OP-2026-0036",
+      "produtor": {
+        "nome": "Camila Martins Rocha",
+        "cpf": "07154516852",
+        "municipio": "Dourados",
+        "uf": "MS"
+      },
+      "cultura": "soja",
+      "areaHectares": 629,
+      "valorSolicitado": 4408584.82,
+      "scoreRisco": 415,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-01-09T11:08:00-03:00",
+      "atualizadaEm": "2026-01-09T11:08:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-09T11:08:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "codigo": "OP-2026-0037",
+      "produtor": {
+        "nome": "Larissa Dias Rocha",
+        "cpf": "77109324877",
+        "municipio": "Sorriso",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 1320,
+      "valorSolicitado": 9820718.8,
+      "scoreRisco": 328,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-20T06:52:00-03:00",
+      "atualizadaEm": "2026-04-20T06:52:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-20T06:52:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "codigo": "OP-2026-0038",
+      "produtor": {
+        "nome": "Larissa Rocha Oliveira",
+        "cpf": "73782639820",
+        "municipio": "Luís Eduardo Magalhães",
+        "uf": "BA"
+      },
+      "cultura": "trigo",
+      "areaHectares": 283,
+      "valorSolicitado": 1898961.97,
+      "scoreRisco": 277,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-20T01:42:00-03:00",
+      "atualizadaEm": "2026-02-25T10:07:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-20T01:42:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-02-25T10:07:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "codigo": "OP-2026-0039",
+      "produtor": {
+        "nome": "Antônio Carvalho Rocha",
+        "cpf": "55886753397",
+        "municipio": "Dourados",
+        "uf": "MS"
+      },
+      "cultura": "trigo",
+      "areaHectares": 847,
+      "valorSolicitado": 6114773.68,
+      "scoreRisco": 977,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-01-28T05:18:00-03:00",
+      "atualizadaEm": "2026-01-31T09:26:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-28T05:18:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-01-31T09:26:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "codigo": "OP-2026-0040",
+      "produtor": {
+        "nome": "Pedro Rocha Souza",
+        "cpf": "71870262182",
+        "municipio": "Dourados",
+        "uf": "MS"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 4662,
+      "valorSolicitado": 35666905.1,
+      "scoreRisco": 787,
+      "status": "aprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-20T08:58:00-03:00",
+      "atualizadaEm": "2026-05-30T13:05:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-20T08:58:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-05-30T13:05:00-03:00",
+          "responsavel": "ana.ribeiro",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "codigo": "OP-2026-0041",
+      "produtor": {
+        "nome": "Rafael Ribeiro Farias",
+        "cpf": "80913431672",
+        "municipio": "Paragominas",
+        "uf": "PA"
+      },
+      "cultura": "milho",
+      "areaHectares": 7024,
+      "valorSolicitado": 34909709.05,
+      "scoreRisco": 444,
+      "status": "em_analise",
+      "safra": "2025/2026",
+      "criadaEm": "2026-01-18T01:04:00-03:00",
+      "atualizadaEm": "2026-01-18T01:04:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-01-18T01:04:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "codigo": "OP-2026-0042",
+      "produtor": {
+        "nome": "José Dias Rodrigues",
+        "cpf": "22196937916",
+        "municipio": "Paragominas",
+        "uf": "PA"
+      },
+      "cultura": "soja",
+      "areaHectares": 57,
+      "valorSolicitado": 251192.76,
+      "scoreRisco": 503,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-09T19:45:00-03:00",
+      "atualizadaEm": "2026-03-19T02:10:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-09T19:45:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-03-19T02:10:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "codigo": "OP-2026-0043",
+      "produtor": {
+        "nome": "Pedro Dias Carvalho",
+        "cpf": "43671369574",
+        "municipio": "Balsas",
+        "uf": "MA"
+      },
+      "cultura": "soja",
+      "areaHectares": 3856,
+      "valorSolicitado": 23339935.72,
+      "scoreRisco": 195,
+      "status": "reprovada",
+      "safra": "2026/2027",
+      "criadaEm": "2026-03-06T12:23:00-03:00",
+      "atualizadaEm": "2026-03-13T01:44:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-06T12:23:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-03-13T01:44:00-03:00",
+          "responsavel": "ricardo.assis",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "codigo": "OP-2026-0044",
+      "produtor": {
+        "nome": "Eduardo Silva Barbosa",
+        "cpf": "21047095203",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "soja",
+      "areaHectares": 6467,
+      "valorSolicitado": 37047679.85,
+      "scoreRisco": 413,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-30T04:09:00-03:00",
+      "atualizadaEm": "2026-05-11T17:21:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-30T04:09:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-05-11T17:21:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "codigo": "OP-2026-0045",
+      "produtor": {
+        "nome": "Eduardo Ribeiro Rocha",
+        "cpf": "74517123626",
+        "municipio": "Sapezal",
+        "uf": "MT"
+      },
+      "cultura": "soja",
+      "areaHectares": 4497,
+      "valorSolicitado": 25910211.8,
+      "scoreRisco": 399,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-05-16T15:02:00-03:00",
+      "atualizadaEm": "2026-05-16T15:02:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-05-16T15:02:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "codigo": "OP-2026-0046",
+      "produtor": {
+        "nome": "Antônio Barbosa Silva",
+        "cpf": "93174612047",
+        "municipio": "Cascavel",
+        "uf": "PR"
+      },
+      "cultura": "milho",
+      "areaHectares": 7011,
+      "valorSolicitado": 48167078.65,
+      "scoreRisco": 718,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-03-22T03:37:00-03:00",
+      "atualizadaEm": "2026-03-26T08:59:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-03-22T03:37:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-03-26T08:59:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "codigo": "OP-2026-0047",
+      "produtor": {
+        "nome": "Eduardo Moreira Pereira",
+        "cpf": "26179640513",
+        "municipio": "Rio Verde",
+        "uf": "GO"
+      },
+      "cultura": "soja",
+      "areaHectares": 577,
+      "valorSolicitado": 2833978.69,
+      "scoreRisco": 880,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-02-09T10:23:00-03:00",
+      "atualizadaEm": "2026-07-04T01:20:07.347Z",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-02-09T10:23:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-07-04T01:20:07.347Z",
+          "responsavel": "alissoncarenhatto",
+          "observacao": "Operacao aprovada apos analise do score e garantias."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "codigo": "OP-2026-0048",
+      "produtor": {
+        "nome": "Patrícia Dias Nascimento",
+        "cpf": "90053293193",
+        "municipio": "Chapadão do Sul",
+        "uf": "MS"
+      },
+      "cultura": "milho",
+      "areaHectares": 5960,
+      "valorSolicitado": 28795024.61,
+      "scoreRisco": 527,
+      "status": "reprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-18T17:53:00-03:00",
+      "atualizadaEm": "2026-05-02T09:55:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-18T17:53:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "reprovada",
+          "data": "2026-05-02T09:55:00-03:00",
+          "responsavel": "carlos.mendes",
+          "observacao": "Score de risco abaixo do mínimo exigido para a linha solicitada."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "codigo": "OP-2026-0049",
+      "produtor": {
+        "nome": "Helena Almeida Nascimento",
+        "cpf": "39502402685",
+        "municipio": "Dourados",
+        "uf": "MS"
+      },
+      "cultura": "cana_de_acucar",
+      "areaHectares": 251,
+      "valorSolicitado": 2238650.8,
+      "scoreRisco": 673,
+      "status": "aprovada",
+      "safra": "2025/2026",
+      "criadaEm": "2026-04-24T18:53:00-03:00",
+      "atualizadaEm": "2026-04-25T20:00:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-04-24T18:53:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        },
+        {
+          "status": "aprovada",
+          "data": "2026-04-25T20:00:00-03:00",
+          "responsavel": "paula.duarte",
+          "observacao": "Score e garantias compatíveis com a política de crédito vigente."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "codigo": "OP-2026-0050",
+      "produtor": {
+        "nome": "Antônio Moreira Dias",
+        "cpf": "84700766123",
+        "municipio": "Não-Me-Toque",
+        "uf": "RS"
+      },
+      "cultura": "milho",
+      "areaHectares": 5202,
+      "valorSolicitado": 20496261.91,
+      "scoreRisco": 749,
+      "status": "em_analise",
+      "safra": "2026/2027",
+      "criadaEm": "2026-06-16T00:10:00-03:00",
+      "atualizadaEm": "2026-06-16T00:10:00-03:00",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-06-16T00:10:00-03:00",
+          "responsavel": "sistema",
+          "observacao": "Operação recebida e enviada para análise de risco."
+        }
+      ]
+    },
+    {
+      "produtor": {
+        "nome": "Alisson Carenhatto",
+        "cpf": "08409696940",
+        "municipio": "Dois Vizinhos",
+        "uf": "PR"
+      },
+      "cultura": "soja",
+      "areaHectares": 100,
+      "valorSolicitado": 100000,
+      "safra": "2026/2027",
+      "codigo": "OP-2026-7930",
+      "scoreRisco": 868,
+      "status": "em_analise",
+      "criadaEm": "2026-07-04T01:58:10.961Z",
+      "atualizadaEm": "2026-07-04T01:58:10.961Z",
+      "historico": [
+        {
+          "status": "em_analise",
+          "data": "2026-07-04T01:58:10.961Z",
+          "responsavel": "sistema",
+          "observacao": "Operacao recebida e enviada para analise de risco."
+        }
+      ],
+      "id": 51
+    }
+  ]
+}
